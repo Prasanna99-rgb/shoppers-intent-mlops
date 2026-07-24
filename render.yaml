@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: shoppers-intent-mlops
+    runtime: docker
+
+    plan: free
+    autoDeploy: true
+
+    healthCheckPath: /
+
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+
+      - key: PYTHONDONTWRITEBYTECODE
+        value: "1"

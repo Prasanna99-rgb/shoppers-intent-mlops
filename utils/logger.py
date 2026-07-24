@@ -1,0 +1,18 @@
+import logging
+import os
+
+os.makedirs("logs", exist_ok=True)
+
+LOG_FILE = os.path.join("logs", "project.log")
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+    handlers=[
+        logging.FileHandler(LOG_FILE),
+        logging.StreamHandler()
+    ]
+)
+
+def get_logger(name):
+    return logging.getLogger(name)
