@@ -775,47 +775,7 @@ Response
 
 ---
 
-# 📷 Application Screenshots
 
-Add screenshots here after uploading them to GitHub.
-
-Example:
-
-```
-docs/images/
-
-home.png
-
-prediction.png
-
-docker.png
-
-mlflow.png
-
-render.png
-```
-
-Example Markdown:
-
-```markdown
-## Home Page
-
-![Home](docs/images/home.png)
-
-## Prediction Result
-
-![Prediction](docs/images/prediction.png)
-
-## MLflow Dashboard
-
-![MLflow](docs/images/mlflow.png)
-
-## Docker Deployment
-
-![Docker](docs/images/docker.png)
-```
-
----
 
 # 🚀 Performance Highlights
 
