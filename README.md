@@ -933,7 +933,7 @@ git push origin feature-name
 
 **Data Analyst | Data Scientist | Machine Learning Engineer**
 
-📧 Email: *your-email@example.com*
+📧 Email: prasannadeshmane9834@gmail.com
 
 💼 LinkedIn
 
